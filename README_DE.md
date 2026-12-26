@@ -401,9 +401,6 @@ Entwicklungsumgebung, Prüfungen vor dem Einreichen und Architekturbeschreibung 
 
 **Tech-Stack**: Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
 
 ## Lizenz
 

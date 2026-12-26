@@ -401,9 +401,6 @@ Geliştirme ortamı, göndermeden önceki denetimler ve mimari notlar için [CON
 
 **Teknoloji yığını**: Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## Yıldız Geçmişi
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
 
 ## Lisans
 

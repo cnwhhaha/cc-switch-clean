@@ -401,10 +401,6 @@ CC_SWITCH_DISABLE_GPU=1 ./CC-Switch-*.AppImage
 
 **Технологический стек**: Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## История звёзд
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
-
 ## Лицензия
 
 MIT © Jason Young

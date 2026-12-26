@@ -401,10 +401,6 @@ Issue でのバグ報告やご提案を歓迎します！新機能を開発す�
 
 **技術スタック**：Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
-
 ## ライセンス
 
 MIT © Jason Young

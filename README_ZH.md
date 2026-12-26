@@ -401,9 +401,6 @@ CC_SWITCH_DISABLE_GPU=1 ./CC-Switch-*.AppImage
 
 **技术栈**：Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
 
 ## License
 

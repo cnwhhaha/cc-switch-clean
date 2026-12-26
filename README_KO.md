@@ -401,10 +401,6 @@ CC_SWITCH_DISABLE_GPU=1 ./CC-Switch-*.AppImage
 
 **기술 스택**: Tauri 2 · Rust · React 18 · TypeScript · SQLite
 
-## Star 히스토리
-
-[![Star History Chart](https://api.star-history.com/svg?repos=farion1231/cc-switch&type=Date)](https://www.star-history.com/#farion1231/cc-switch&Date)
-
 ## 라이선스
 
 MIT © Jason Young
